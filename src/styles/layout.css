@@ -1,0 +1,153 @@
+.app {
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 520px;
+  margin: 0 auto;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.app-header {
+  background: var(--user-col);
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.app-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-header .brand-icon {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.app-header .brand-title {
+  margin: 0;
+  font-weight: 500;
+  font-size: 14px;
+  color: #fff;
+}
+
+.app-header .brand-subtitle {
+  margin: 0;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.app-header .header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.saved-badge {
+  font-size: 11px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  padding: 2px 8px;
+  color: #fff;
+}
+
+.user-switcher {
+  display: flex;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.user-switcher button {
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.user-switcher button.active {
+  background: #fff;
+  color: #333;
+}
+
+.app-tabs {
+  background: #fff;
+  border-bottom: 1px solid #e5e5e0;
+  display: flex;
+}
+
+.app-tabs button {
+  flex: 1;
+  border: none;
+  background: none;
+  padding: 8px 2px;
+  text-align: center;
+  border-bottom: 2px solid transparent;
+  color: #999;
+}
+
+.app-tabs button.active {
+  border-bottom-color: var(--user-col);
+  color: var(--user-col);
+}
+
+.app-tabs .tab-icon {
+  display: block;
+  margin: 0 auto 2px;
+}
+
+.app-tabs .tab-label {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.app-body {
+  background: #f7f7f4;
+  padding: 16px;
+  min-height: 500px;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 8px;
+  font-size: 11px;
+  color: #aaa;
+  background: #f7f7f4;
+  border-top: 1px solid #e5e5e0;
+}
+
+.tab-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.scroll-row {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.list-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

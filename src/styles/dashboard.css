@@ -1,0 +1,198 @@
+.balance-card {
+  background: var(--user-col);
+  border-radius: 12px;
+  padding: 16px 18px;
+  color: #fff;
+}
+
+.balance-card .eyebrow {
+  margin: 0 0 2px;
+  font-size: 10px;
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.balance-card .amount {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.balance-card .subtext {
+  margin: 4px 0 0;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.balance-card .breakdown {
+  display: flex;
+  gap: 20px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 11px;
+}
+
+.balance-card .breakdown p:first-child {
+  margin: 0 0 2px;
+  opacity: 0.65;
+}
+
+.balance-card .breakdown p:last-child {
+  margin: 0;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.paid-summary-card {
+  background: var(--user-bg);
+}
+
+.paid-summary-card .who-label {
+  margin: 0 0 3px;
+  font-size: 11px;
+  color: var(--user-col);
+  font-weight: 500;
+}
+
+.paid-summary-card .who-amount {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--user-col);
+}
+
+.cat-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.cat-row .cat-icon {
+  color: var(--user-col);
+  flex-shrink: 0;
+  width: 16px;
+}
+
+.cat-row .bar-track {
+  flex: 1;
+  height: 3px;
+  background: #f0f0ec;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.cat-row .bar-fill {
+  height: 100%;
+  background: var(--user-col);
+  border-radius: 3px;
+}
+
+.cat-row .cat-total {
+  font-size: 11px;
+  font-weight: 500;
+  color: #555;
+  min-width: 65px;
+  text-align: right;
+}
+
+.recent-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.recent-row .recent-icon-wrap {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--user-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.recent-row .recent-icon-wrap .ic {
+  color: var(--user-col);
+}
+
+.recent-row .recent-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.recent-row .recent-desc {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1a1a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.recent-row .recent-meta {
+  margin: 0;
+  font-size: 11px;
+  color: #888;
+}
+
+.recent-row .recent-meta .who {
+  color: var(--user-col);
+}
+
+.recent-row .recent-amount {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1a1a;
+  flex-shrink: 0;
+}
+
+.my-task-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.my-task-row .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--user-col);
+  flex-shrink: 0;
+}
+
+.my-task-row .title {
+  margin: 0;
+  font-size: 13px;
+  color: #1a1a1a;
+  flex: 1;
+}
+
+.my-task-row .due {
+  font-size: 11px;
+  color: #888;
+}
+
+.last-message-card {
+  display: flex;
+  gap: 10px;
+}
+
+.last-message-card .from {
+  margin: 0 0 3px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.last-message-card .text {
+  margin: 0;
+  font-size: 13px;
+  color: #555;
+}

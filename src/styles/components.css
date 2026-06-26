@@ -1,0 +1,236 @@
+/* ---- shared building blocks ---- */
+.card {
+  background: #fff;
+  border: 1px solid #e5e5e0;
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #d0d0cc;
+  border-radius: 8px;
+  font-size: 13px;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+.field-label {
+  font-size: 11px;
+  color: #888;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.section-label {
+  margin: 0 0 12px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 32px 0;
+  color: #bbb;
+}
+
+.empty-state .ic {
+  display: block;
+  margin: 0 auto 8px;
+  opacity: 0.4;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: 13px;
+}
+
+/* ---- avatar ---- */
+.avatar {
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  flex-shrink: 0;
+  background: var(--user-col);
+}
+
+/* ---- name chip ---- */
+.chip {
+  background: var(--user-bg);
+  color: var(--user-col);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+/* ---- pill toggle button ---- */
+.pill {
+  border: none;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 11px;
+  font-weight: 500;
+  background: #eee;
+  color: #555;
+  flex-shrink: 0;
+}
+
+.pill.active {
+  background: var(--active-col);
+  color: #fff;
+}
+
+.pill:not(.active) {
+  background: var(--inactive-bg, #eee);
+  color: var(--active-col, #555);
+}
+
+/* ---- action button ---- */
+.action-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 7px 13px;
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  background: var(--btn-col);
+  color: #fff;
+}
+
+.action-btn.ghost {
+  border: 1px solid #ccc;
+  background: transparent;
+  color: #555;
+}
+
+/* ---- toggle option button (paidBy / split / category / who) ---- */
+.option-btn {
+  flex: 1;
+  padding: 7px;
+  border: 1.5px solid #d0d0cc;
+  border-radius: 8px;
+  background: transparent;
+  color: #888;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.option-btn.selected {
+  border-color: var(--opt-col);
+  background: var(--opt-bg);
+  color: var(--opt-col);
+}
+
+.option-btn.unassigned {
+  border-color: #d0d0cc;
+  color: #555;
+}
+
+.option-btn.unassigned.selected {
+  border-color: #888;
+  background: #f5f5f3;
+}
+
+.cat-btn {
+  padding: 8px 4px;
+  border: 1.5px solid #d0d0cc;
+  border-radius: 8px;
+  background: transparent;
+  text-align: center;
+}
+
+.cat-btn.selected {
+  border-color: var(--opt-col);
+  background: var(--opt-bg);
+}
+
+.cat-btn .ic {
+  color: #999;
+  display: block;
+  margin: 0 auto 3px;
+}
+
+.cat-btn.selected .ic {
+  color: var(--opt-col);
+}
+
+.cat-btn span {
+  font-size: 10px;
+  color: #888;
+}
+
+.cat-btn.selected span {
+  color: var(--opt-col);
+}
+
+.recur-btn {
+  padding: 5px 4px;
+  border: 1.5px solid #d0d0cc;
+  border-radius: 6px;
+  background: transparent;
+  color: #888;
+  font-size: 11px;
+}
+
+.recur-btn.selected {
+  border-color: var(--opt-col);
+  background: var(--opt-bg);
+  color: var(--opt-col);
+}
+
+.badge-shared {
+  font-size: 10px;
+  background: #ede9fe;
+  color: #7c3aed;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+.icon-btn {
+  border: none;
+  background: none;
+  padding: 4px;
+  color: #ccc;
+}
+
+.checkbox-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  border: 1.5px solid #ccc;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 0;
+}
+
+.checkbox-circle.done {
+  border-color: var(--user-col);
+  background: var(--user-col);
+}
+
+.primary-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  background: var(--user-col);
+  color: #fff;
+  width: 100%;
+}

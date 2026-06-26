@@ -1,0 +1,102 @@
+.stat-card {
+  text-align: center;
+  padding: 10px 6px;
+}
+
+.stat-card .stat-value {
+  margin: 0 0 2px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.stat-card .stat-label {
+  margin: 0;
+  font-size: 10px;
+  color: #888;
+}
+
+.tasks-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tasks-toolbar .filters {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.new-task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.new-task-form .row {
+  display: flex;
+  gap: 8px;
+}
+
+.new-task-form .row > div {
+  flex: 1;
+}
+
+.assignee-grid {
+  display: flex;
+  gap: 6px;
+}
+
+.recur-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-row.done {
+  opacity: 0.5;
+}
+
+.task-row .info {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-row .title {
+  margin: 0 0 2px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1a1a;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.task-row.done .title {
+  text-decoration: line-through;
+}
+
+.task-row .meta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.task-row .meta .unassigned {
+  font-size: 10px;
+  color: #aaa;
+}
+
+.task-row .meta .due {
+  font-size: 10px;
+  color: #aaa;
+}

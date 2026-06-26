@@ -1,0 +1,76 @@
+.messages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.message-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.message-row.me {
+  flex-direction: row-reverse;
+}
+
+.message-row .bubble-col {
+  display: flex;
+  flex-direction: column;
+  max-width: 78%;
+}
+
+.message-row.me .bubble-col {
+  align-items: flex-end;
+}
+
+.message-row:not(.me) .bubble-col {
+  align-items: flex-start;
+}
+
+.message-bubble {
+  padding: 9px 14px;
+  font-size: 13px;
+  line-height: 1.55;
+  border-radius: 4px 16px 16px 16px;
+  background: #fff;
+  color: #1a1a1a;
+  border: 1px solid #e5e5e0;
+}
+
+.message-row.me .message-bubble {
+  border-radius: 16px 4px 16px 16px;
+  background: var(--user-col);
+  color: #fff;
+  border: none;
+}
+
+.message-time {
+  margin: 3px 5px 0;
+  font-size: 10px;
+  color: #aaa;
+}
+
+.message-input-bar {
+  display: flex;
+  gap: 8px;
+}
+
+.message-input-bar .input {
+  flex: 1;
+  border-radius: 999px;
+}
+
+.send-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 7px 13px;
+  background: var(--user-col);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  flex-shrink: 0;
+}
